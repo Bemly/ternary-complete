@@ -105,3 +105,5 @@ python3 scripts/check_terms.py    # runs automatically on every commit
 Coding-agent rules live in [AGENTS.md](AGENTS.md): verify before every commit,
 keep UI text in `i18n.js` / `levels*.js`, no emoji, no rounded corners on UI
 chrome, wires cross-but-never-merge.
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)

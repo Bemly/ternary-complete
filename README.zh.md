@@ -99,3 +99,5 @@ python3 scripts/check_terms.py    # 每次提交自动跑
 
 给 coding agent 的规则见 [AGENTS.md](AGENTS.md)：改完必验证必提交，
 面向玩家的文案不许硬编码中文，禁 emoji，UI 铬禁圆角，导线只许交叉不许合并。
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
